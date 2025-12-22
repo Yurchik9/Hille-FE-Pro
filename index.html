@@ -5,39 +5,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="hw13.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+        }
+
+        .form {
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+        }
+
+        input,
+        textarea,
+        button {
+            width: 100%;
+            margin-bottom: 5px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .error {
+            color: red;
+            font-size: 12px;
+            margin-bottom: 10px;
+            display: none;
+        }
+
+        button {
+            background: #2ea4ff;
+            border: none;
+            color: #fff;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
 </head>
 
 <body>
-    <script>
-        /* const num = 42;
-        const str = "Hello";
-        const bool = true;
-        const undef = undefined;
-        const big = 9007199254740991n;
-        const sym = Symbol("id");
-        const obj = {
-            name: "Yura",
-            age: 18
-        };
 
-        console.log(typeof num)
-        console.log(typeof str)
-        console.log(typeof bool)
-        console.log(typeof undef)
-        console.log(typeof big)
-        console.log(typeof sym)
-        console.log(typeof obj) */
-        //-----------------HW3_2------------------\\
-        /* const str1 = prompt("First line: ")
-        const str2 = prompt("Second line: ")
-        const str3 = prompt("Third line: ")
+    <form class="form" id="contactForm">
+        <h2>We would like to help you</h2>
 
-        console.log(`Your lines ${str1}, ${str2}, ${str3} `)
- */
-        //-----------------HW3_3--------------------\\
-        const num = prompt("Enter 5 digit number: ")
-        console.log(num.split("").join(" "))
-    </script>
+        <input type="text" id="name" placeholder="Name">
+        <div class="error" id="nameError"></div>
+
+        <textarea id="message" placeholder="Message"></textarea>
+        <div class="error" id="messageError"></div>
+
+        <input type="text" id="phone" placeholder="Phone number (+380...)">
+        <div class="error" id="phoneError"></div>
+
+        <input type="text" id="email" placeholder="Email">
+        <div class="error" id="emailError"></div>
+
+        <button type="submit">Send message</button>
+    </form>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
