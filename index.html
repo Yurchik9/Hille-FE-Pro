@@ -1,43 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Slider</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="hw14.js" defer></script>
 </head>
-
 <body>
-    <script>
-        /* const num = 42;
-        const str = "Hello";
-        const bool = true;
-        const undef = undefined;
-        const big = 9007199254740991n;
-        const sym = Symbol("id");
-        const obj = {
-            name: "Yura",
-            age: 18
-        };
 
-        console.log(typeof num)
-        console.log(typeof str)
-        console.log(typeof bool)
-        console.log(typeof undef)
-        console.log(typeof big)
-        console.log(typeof sym)
-        console.log(typeof obj) */
-        //-----------------HW3_2------------------\\
-        /* const str1 = prompt("First line: ")
-        const str2 = prompt("Second line: ")
-        const str3 = prompt("Third line: ")
+<div class="slider">
 
-        console.log(`Your lines ${str1}, ${str2}, ${str3} `)
- */
-        //-----------------HW3_3--------------------\\
-        const num = prompt("Enter 5 digit number: ")
-        console.log(num.split("").join(" "))
-    </script>
+    <button class="btn prev">‹</button>
+
+    <div class="slides">
+
+        <div class="slide active">
+            <img src="./images/avatar.jpg" alt="">
+            <div class="text">
+                <h5>КОМАНДА</h5>
+                <h1>
+                    Ми звикли брати на себе відповідальність та завжди гарантуємо
+                    чесну, вчасну допомогу, навіть у ситуаціях, коли більшість безсилі.
+                </h1>
+                <h4>Олександр Олександровський</h4>
+                <p>Керуючий партнер</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="./images/avatar.jpg" alt="">
+            <div class="text">
+                <h5>КОМАНДА</h5>
+                <h1>
+                    Ми працюємо швидко, чесно та відповідально навіть у найскладніших
+                    юридичних ситуаціях.
+                </h1>
+                <h4>Іван Іванов</h4>
+                <p>Юрист</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="./images/avatar.jpg" alt="">
+            <div class="text">
+                <h5>КОМАНДА</h5>
+                <h1>
+                    Наш досвід дозволяє знаходити рішення там, де інші опускають руки.
+                </h1>
+                <h4>Марія Петренко</h4>
+                <p>Адвокат</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="btn next">›</button>
+
+</div>
+
+<div class="dots"></div>
+
 </body>
-
 </html>
