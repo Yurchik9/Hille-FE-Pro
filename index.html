@@ -1,43 +1,47 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="uk">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO</title>
 </head>
 
 <body>
-    <script>
-        /* const num = 42;
-        const str = "Hello";
-        const bool = true;
-        const undef = undefined;
-        const big = 9007199254740991n;
-        const sym = Symbol("id");
-        const obj = {
-            name: "Yura",
-            age: 18
-        };
+    <div class="container py-5" style="max-width: 720px;">
+        <h1 class="mb-4">TODO</h1>
 
-        console.log(typeof num)
-        console.log(typeof str)
-        console.log(typeof bool)
-        console.log(typeof undef)
-        console.log(typeof big)
-        console.log(typeof sym)
-        console.log(typeof obj) */
-        //-----------------HW3_2------------------\\
-        /* const str1 = prompt("First line: ")
-        const str2 = prompt("Second line: ")
-        const str3 = prompt("Third line: ")
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="input-group mb-3">
+                    <input id="taskInput" type="text" class="form-control" placeholder="Додай нову задачу..." />
+                    <button id="addBtn" class="btn btn-primary">Add</button>
+                </div>
 
-        console.log(`Your lines ${str1}, ${str2}, ${str3} `)
- */
-        //-----------------HW3_3--------------------\\
-        const num = prompt("Enter 5 digit number: ")
-        console.log(num.split("").join(" "))
-    </script>
+                <ul id="taskList" class="list-group"></ul>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade" id="taskModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Текст задачі</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="modalText" class="mb-0"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрити</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
 </body>
 
 </html>
