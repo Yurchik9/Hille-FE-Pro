@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO</title>
+  <script type="module" crossorigin src="/assets/index-DSclTe4O.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B9EWcvoG.css">
+</head>
+
+<body>
+    <div class="container py-5" style="max-width: 720px;">
+        <h1 class="mb-4">TODO</h1>
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="input-group mb-3">
+                    <input id="taskInput" type="text" class="form-control" placeholder="Додай нову задачу..." />
+                    <button id="addBtn" class="btn btn-primary">Add</button>
+                </div>
+
+                <ul id="taskList" class="list-group"></ul>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade" id="taskModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Текст задачі</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="modalText" class="mb-0"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрити</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

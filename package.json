@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "babel:build": "babel src --out-dir dist --source-maps",
+    "babel:watch": "babel src --out-dir dist --watch --source-maps"
   },
   "repository": {
     "type": "git",
@@ -15,13 +17,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Yurchik9/Hille-FE-Pro/issues"
   },
   "homepage": "https://github.com/Yurchik9/Hille-FE-Pro#readme",
   "devDependencies": {
-    "vite": "^6.4.1"
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "vite": "^6.4.1",
+    "vite-plugin-babel": "^1.4.1"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
