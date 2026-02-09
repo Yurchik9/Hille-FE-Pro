@@ -1,7 +1,7 @@
 import "bootstrap/dist/css/bootstrap.min.css"
 import { Modal } from "bootstrap"
 import Swal from "sweetalert2"
-import "./style.css"
+import "./style.scss"
 
 const list = document.getElementById("taskList")
 const input = document.getElementById("taskInput")
