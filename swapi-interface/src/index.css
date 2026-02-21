@@ -1,0 +1,32 @@
+html, body, #root {
+  background-color: #2b3035;
+  color: #ffffff;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.yellow-text {
+  color: #FFE300;
+}
+
+.well-custom {
+  background-color: #ebebeb;
+  border: 1px solid #e3e3e3;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: inset 0 1px 1px rgba(0,0,0,.05);
+}
+
+pre {
+  color: #333;
+  margin-bottom: 0;
+}
+
+.navbar-custom {
+  background-color: transparent;
+  border-bottom: 1px solid #3e444c;
+}
+
+.navbar-custom a {
+  color: #fff !important;
+}
